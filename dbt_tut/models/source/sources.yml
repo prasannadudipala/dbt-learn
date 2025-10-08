@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: src
+    database: dbt_catalog
+    schema: src  
+    tables:
+      - name: fact_sales
+      - name: dim_customer
+      - name: dim_date
+      - name: dim_product
+      - name: dim_store
+      - name: fact_returns
