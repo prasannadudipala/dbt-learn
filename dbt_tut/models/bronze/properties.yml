@@ -1,0 +1,7 @@
+models:
+  - name: bronze_sales #  Must match the filename of a model -- including case sensitivity.
+    columns:
+      - name: sales_id
+        data_tests:
+          - unique
+          - not_null
